@@ -2,7 +2,7 @@ services:
   - type: web
     name: cronograma-tjce
     runtime: docker
-    plan: starter
+    plan: free
     dockerfilePath: ./Dockerfile
     healthCheckPath: /
     disk:
