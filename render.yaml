@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: cronograma-tjce
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    disk:
+      name: cronograma-dados
+      mountPath: /var/www/html/dados
+      sizeGB: 1
